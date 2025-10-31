@@ -1,0 +1,9 @@
+OAR/*
+__pycache__/*
+script*
+logs/*
+*.jpg
+features/*
+f_theta/*
+models/__pycache__/*
+*.pyc
